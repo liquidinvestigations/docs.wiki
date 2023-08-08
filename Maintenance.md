@@ -31,13 +31,13 @@ Watch out for breaking changes in the configuration by looking at the changelogs
 
 To shut down the bundle, stop the cluster container, with a generous timeout:
 ```shell
-docker stop -t 120 cluster
+docker stop -t 300 cluster
 ```
 
 If Nomad isn't configured to drain jobs (or the drain operation fails) you may also need to kill all containers it left behind:
 
 ```shell
-docker stop $(docker ps -qa)
+docker stop -t 300 $(docker ps -qa)
 ```
 
 ## Clean reset
@@ -46,8 +46,8 @@ Some [Nomad versions](https://www.nomadproject.io/guides/upgrade/upgrade-specifi
 
 ```bash
 ./liquid halt
-docker stop -t 120 cluster
-docker stop $(docker ps -qa)
+docker stop -t 300 cluster
+docker stop -t 300 $(docker ps -qa)
 docker system prune --all --force --volumes
 sudo rm -rf /opt/cluster/var/nomad
 ```
