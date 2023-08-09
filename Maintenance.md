@@ -48,7 +48,6 @@ Some [Nomad versions](https://www.nomadproject.io/guides/upgrade/upgrade-specifi
 ./liquid halt
 docker stop -t 300 cluster
 docker stop -t 300 $(docker ps -qa)
-docker system prune --all --force --volumes
 sudo rm -rf /opt/cluster/var/nomad
 ```
 
