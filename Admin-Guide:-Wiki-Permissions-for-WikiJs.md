@@ -99,7 +99,12 @@ Recommendation: Remove `asset:write` and `page:write` permissions from / folder,
  * * if needed, set the `IMPORT_DOKU_ROOT` variable to the dokuwiki data root (by default `/opt/node/volumes/dokuwiki`)
  * * run script: `./scripts/export-dokuwiki-into-wikijs.sh`
  * * follow instructions printed on screen using Administrator account\
- * * mention this red links problem & workaround: https://github.com/CRJI/EIC/issues/1041
+* imported pages links are red?
+* - Click "Page Actions > Edit page"
+* - Click the greyed out "  ✅ SAVED" button
+* - Click the red " ✖ CLOSE"
+* - Links are now blue.
+
 
 ### Create existing users in Wiki.js
 
