@@ -74,7 +74,10 @@ Caveat: The UI doesn't alert you on this:
 * it lets the user to enable some permissions in 'Page Rules' even if the user forgets to enable them in 'Permissions'
 * it doesn't warn the user after permissions were added under 'Permissions' without ever using them under 'Page Rules'
 
-The administration of permissions should only happen on **1 browser tab**. If you have 2 browser tabs open and toggle between 'Permissions' and 'Page Rules', the permissions or rules don't stick.
+### Other Caveats
+
+- If the "Guest" group has permission to do see/do anything on the homepage, then Wiki.js will not auto-login the user into their SSO account, and they will need to manually click the "Login" button in the corner every time they sign in.
+- The administration of permissions should only happen on **1 browser tab**. If you have 2 browser tabs open and toggle between 'Permissions' and 'Page Rules', the permissions or rules often don't stick.
 
 For more details around 'Permissions' and 'Page Rules', please check out https://docs.requarks.io/groups
 
