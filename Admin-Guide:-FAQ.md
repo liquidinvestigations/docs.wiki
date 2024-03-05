@@ -11,7 +11,7 @@
 
 **Problem**: Users have to click the profile icon in the top right to be authenticated, instead of it happening automatically on entering the wiki.
 
-**Fix**: Remove all "Permissions" and all "Page Rules" from the "Guest" group. The "Guest" group should NOT ever have access to anything; this is what causes Wiki.js to decide to attempt to auto-login user.
+**Fix**: Remove all "Permissions" and all "Page Rules" from the "Guest" group. The "Guest" group should NOT ever have access to anything; this  causes Wiki.js to auto-login the user.
 
 ## Invalid HTTPS certificates
 
