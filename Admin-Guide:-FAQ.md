@@ -36,8 +36,9 @@ To follow Traefik's progress in getting the HTTPS certificates from LetsEncrypt 
 
 1. View Nomad errors in the Nomad UI. Nomad errors will be available in the Nomad UI after navigating to the job.
 2. Check Nomad logs with `docker exec cluster ./cluster.py tail nomad` - report any errors found there.
-Try [running a clean reset](https://github.com/liquidinvestigations/docs/wiki/Maintenance#clean-reset). Watch out for [docker daemon GOMAXPROCS](https://github.com/liquidinvestigations/cluster/blob/474f0fd4910bee7e70a1ad09771f9c8033d7d63e/examples/registry-systemd-override.conf#L3) if you are running on many cores. For machines with >32 cores, we recommend configuring docker with `GOMAXPROCS` of 8-12.
-
+3. Try [running a clean reset](https://github.com/liquidinvestigations/docs/wiki/Maintenance#clean-reset).
+4. Configure [docker daemon GOMAXPROCS](https://github.com/liquidinvestigations/cluster/blob/474f0fd4910bee7e70a1ad09771f9c8033d7d63e/examples/registry-systemd-override.conf#L3) if you are running on many cores. For machines with >32 cores, we recommend configuring docker with `GOMAXPROCS` of 8-12.
+5. If running on recent RHEL or similar linux distributon, try to Disable SELinux.
 
 
 
