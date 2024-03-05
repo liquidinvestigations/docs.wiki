@@ -78,6 +78,7 @@ Caveat: The UI doesn't alert you on this:
 
 - If the "Guest" group has permission to do see/do anything on the homepage, then Wiki.js will not auto-login the user into their SSO account, and they will need to manually click the "Login" button in the corner every time they sign in.
 - The administration of permissions should only happen on **1 browser tab**. If you have 2 browser tabs open and toggle between 'Permissions' and 'Page Rules', the permissions or rules often don't stick.
+- Please double-check every single admin change by force-refreshing admin page with `Ctrl-Shift-R`. It's easy to ignore the green "Update User" / "Update Group" button in the top-right corner of the page. Changing anything in the page has no effect until that button is clicked, even if there are green popups on the screen.
 
 For more details around 'Permissions' and 'Page Rules', please check out https://docs.requarks.io/groups
 
