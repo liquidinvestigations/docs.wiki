@@ -42,16 +42,16 @@ Click on the group of your choice to assign users.
 
 
 
-Assign **Permissions** to a group; these allow or deny users specific actions on the wiki page.
+Assign **Permissions** to your specific groups; these allow or deny users specific actions on all wiki pages.
 
-You can start by editing group permissions and removing the default access. (ex. Guest group).
+**First, remove all Permissions from the "Guest" group.**
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/adminwikijs9.png" width=800 align=center>
 
 <BR CLEAR=”right” />
 <BR CLEAR=”right” />
 
-Afterwards you can assign permissions on a case by case basis.
+Afterwards you can assign permissions to *groups other than Guest* on a case by case basis.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/adminwikijs.7.png" width=800 align=center>
 
