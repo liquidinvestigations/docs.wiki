@@ -43,3 +43,5 @@ The relevant settings are in the `Privacy settings for sharing` section:
 You can
 1. Allow username autocompletion (this will give suggestions upon typing into the sharing field). If enabled this can also be limited to autocompletion for only users within the same group.
 2. Allow autocompletion when entering the full name. This means no suggestions will be shown, you can only select the user after entering the full name.
+
+![Enable sharing](https://github.com/liquidinvestigations/docs-img/blob/429848953f49899e415dab66c6b266368324749f/enable_user_sharing.png)
