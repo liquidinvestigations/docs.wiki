@@ -34,7 +34,7 @@ Choose `Users`, click on the user that you created the token for (your own user)
 
 Hoover can now synchronize your group folders and collections can be created from them.
 
-Collections based on Nextcloud folders can be `public` (available for everybody with access to Liquid) or can be `private` (for specific users to search). 
+Collections based on Nextcloud folders can be `public` (available for everybody with access to Liquid) or can be `private` (for specific users to search). Note that for the moment there is no syncronisation between existing groups in Nextcloud and groups in Hoover - the permissions in Hoover need to be manually added to correspond to permissions in Nextcloud. 
 
 ![App token](https://github.com/liquidinvestigations/docs-img/blob/eddca43e00db6258f057dec6d162be165ef31715/add_token_menu.png)
 ## Hoover Nextcloud Collections ##
