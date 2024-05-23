@@ -20,14 +20,21 @@ Users can be added to existing groups by clicking on the `Active users` entry in
 ## Group Folders ##
 To share a folder between groups, the [`groupfolder`](https://github.com/nextcloud/groupfolders) plugin is enabled. This is the preferred way to share files and also the way to synchronize files with `hoover`. Only group folders are scanned by hoover and can be used to create collections from them.
 
-Managing group folders can be done by clicking on your profile Icon in the top right corner and then `Administrational settings`. In the sidebar scroll down a bit until you find the `Group folders` entry. There you can create and edit group folders.
+Managing group folders can be done by clicking on your profile Icon in the top right corner and then `Administration settings`. In the sidebar scroll down a bit until you find the `Group folders` entry. There you can create and edit group folders.
+
+When you grant permissions to a group make sure to only give `Write` permissions and no `Share` or `Deleate` permissions, to prevent colleagues to issue additional share links or to delete each-other work. 
+
+<img width="838" alt="Screenshot 2024-05-23 at 14 51 25" src="https://github.com/liquidinvestigations/docs/assets/7823491/03746aa2-613b-4405-988e-d560b51ebd07">
+
 
 ## App token ##
-For hoover to be able to access the Nextcloud files an app token needs to be created and added to the user in the hoover admin menu. In Nextcloud go to Profile icon -> `Administrational settings` and click on `Security` in the sidebar. There you can add a new app token at the bottom. Copy that app token and go to the hoover admin menu.
+For hoover to be able to access the Nextcloud files an app token needs to be created and added to the user in the hoover admin menu. In Nextcloud go to Profile icon -> `Administration settings` and click on `Security` in the sidebar. There you can add a new app token at the bottom. Copy that app token and go to the hoover admin menu.
 
 Choose `Users`, click on the user that you created the token for (your own user) and scroll down until you find the `WebDAV Password` field. Enter the token there and click `Save`.
 
 Hoover can now synchronize your group folders and collections can be created from them.
+
+Collections based on Nextcloud folders can be `public` (available for everybody with access to Liquid) or can be `private` (for specific users to search). 
 
 ![App token](https://github.com/liquidinvestigations/docs-img/blob/eddca43e00db6258f057dec6d162be165ef31715/add_token_menu.png)
 ## Hoover Nextcloud Collections ##
