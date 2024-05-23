@@ -22,7 +22,7 @@ To share a folder between groups, the [`groupfolder`](https://github.com/nextclo
 
 Managing group folders can be done by clicking on your profile Icon in the top right corner and then `Administration settings`. In the sidebar scroll down a bit until you find the `Group folders` entry. There you can create and edit group folders.
 
-When you grant permissions to a group make sure to only give `Write` permissions and no `Share` or `Deleate` permissions, to prevent colleagues to issue additional share links or to delete each-other work. 
+When you grant permissions to a group make sure to only give `Write` permissions and no `Share` or `Delete` permissions, to prevent colleagues to issue additional share links or to delete each-other work (also note that when Deleting files in a Nextcloud collection, the content of that file remains available in Hoover). 
 
 <img width="838" alt="Screenshot 2024-05-23 at 14 51 25" src="https://github.com/liquidinvestigations/docs/assets/7823491/03746aa2-613b-4405-988e-d560b51ebd07">
 
