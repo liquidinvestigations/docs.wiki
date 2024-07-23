@@ -82,3 +82,101 @@ _Caveat: If you just created a new document and try to open it for the first tim
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/12LI.png" width=200 align=center>
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/13LI.png" width=900 align=center>
+
+
+## Feeding Nextcloud28 group folders into Hoover ##
+Users can upload files into a group folder and a user admin can create a Hoover collection from that folder. It is possible to have many group folders for different groups. After the admin has added the collection to Hoover, it works like any other collections using Hoover. 
+
+Below are the detailed steps to do so:
+
+### Creating a new app password
+
+An admin user will create a one-time per account token to link Nextcloud28 with Hoover
+
+1. Go to Nextcloud28 > User Profile > Admin Settings > Security > Devices and sessions
+2. Type in the ‘App name’ box your name
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/17LI.png" width=600 align=center>
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/15LI.png" width=400 align=center>
+
+<BR CLEAR=”right” />
+
+<BR CLEAR=”right” />
+
+3.  Click on ‘Create new app password’ 
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/16LI.png" width=400 align=center>
+
+<BR CLEAR=”right” />
+
+<BR CLEAR=”right” />
+
+4. Go to https://hoover.timisoara.alt-f4.ro/admin/
+
+5. Click on Users and choose your admin user name  (eg. admin.timișoara)
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/18LI.png" width=600 align=center>
+
+6. Scroll down, copy paste the newly created app password (eg. NYAa3-P3A3o-7AmmT-JftRz-RGmfb) in the **Web Dav** field & click **‘Save and Continue’**
+
+_Caveat: When creating the Web Dav password, the Nextcloud28 group folder(s) associated with the admin user are added to the Hoover Nextcloud directory._
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/19LI.png" width=800 align=center>
+
+### Connecting an existing Nextcloud28 group folder to Hoover
+
+Please follow these steps:
+
+1. Go to Hoover >**Nextcloud Directories** to check if the group folder of your choice (eg. GroupFolderAndreea) was added.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/20LI.png" width=900 align=center>
+
+<BR CLEAR=”right” />
+
+<BR CLEAR=”right” />
+
+2. Go to Hoover > **Nextcloud Collections** and hit the **+Add** button to  add your collection
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/21LI.png" width=300 align=center>
+
+<BR CLEAR=”right” />
+
+<BR CLEAR=”right” />
+
+3.  Name your collection similar to  your NextCloud group folder, choose the appropriate directory and and click **‘Save and Continue’**
+
+_Caveat: Hoover collection names need to be lowercase alphanumeric and at least 3 letters; Currently when selecting the directory the UI doesn’t show  you the full name. This is a bug (Issue #1205)_
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/22LI.png" width=600 align=center>
+
+<BR CLEAR=”right” />
+
+<BR CLEAR=”right” />
+
+4. Go to Hoover > **Collections**, find your collection, give it a descriptive title and edit access controls.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/23LI.png" width=800 align=center>
+
+<BR CLEAR=”right” />
+
+<BR CLEAR=”right” />
+
+
+5. Congrats, your NextCloud28  group folder is now a searchable collection in Hoover!
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/24LI.png" width=600 align=center>
+
+<BR CLEAR=”right” />
+
+<BR CLEAR=”right” />
+
+
+
+An extensive guide to Nextcloud is available here
+https://docs.nextcloud.com/server/latest/user_manual/en/
+
+***
+
+<BR CLEAR=”left” />
+
+Back to our detailed [User Guide](https://github.com/liquidinvestigations/docs/wiki/User-Guide).
+
+
