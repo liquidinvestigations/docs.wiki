@@ -1,5 +1,5 @@
 # User Documentation #
-## Dealing with documents within Liquid Investigations ##
+## Dealing with documents in Liquid Investigations ##
 Liquid investigations uses two technologies to handle documents:
 
 
