@@ -1,30 +1,33 @@
 # User Documentation #
-## Sharing documents within Liquid Investigations ##
-Liquid investigations uses two technologies to share documents:
+## Dealing with documents within Liquid Investigations ##
+Liquid investigations uses two technologies to handle documents:
 
 
-*  **Hoover**, requiring the assistance of your **sysadmin**, who will index and make a collection of documents sharable for you. This way of sharing documents is ideal for **larger documents collections** (eg. leaks).
+*  **Hoover**, requires the assistance of your **sysadmin**, who will index and make a collection of documents searchable and sharable for you. Ideal for **larger documents collections**.
 
 
-*  **Nextcloud28**, requiring one **admin user** per each news outlet to create group files. This way of sharing is great for sharing smaller collections of documents that can be managed manually, **for projects that are not leaks**.
+*  **Nextcloud28**, requires one **admin user** per each news outlet to upload and create group files. Ideal for uploading and sharing **smaller collections of documents** that can be managed manually.
 
 
-However, integrating Nextcloud28 group folders into Hoover offers significant advantages, particularly due to Hoover's faceted search and OCR capabilities.
+Integrating Nextcloud28 group folders into Hoover offers significant advantages, particularly due to Hoover's faceted search and OCR capabilities.
 
-__Caveat_: Only Nextcloud28 group folders can be pulled into Hoover!_
+_Caveat:_
+* _Only Nextcloud28 group folders can be pulled into Hoover!_
+* _Only admins can change group folders!_
 
 ## Nextcloud28 Group Folders ##
 You will automatically land on the ‘All files’ view. Here you will see two types of folders: 
 
 
-![Individual Folder](https://github.com/liquidinvestigations/docs-img/blob/main/14LI.png) **Individual (personal) folders** can be  easily created by clicking the **+ New** button; Individual folders can’t be shared by link or user. 
+![Individual Folder](https://github.com/liquidinvestigations/docs-img/blob/main/14LI.png) **Individual (personal) folders** can be  easily created by clicking the **+ New** button; Individual folders are private user folders and can’t be shared. These folders are not integrated with Hoover.
 
-_Caveat: When naming folders, use only alphanumeric characters and no spaces!_
+_Caveat: When naming folders, please use only ASCII characters_
 
 
-![Group Folder](https://github.com/liquidinvestigations/docs-img/blob/main/1LI.jpng.jpg) **Group folders** (which require admin privilege to be created); Only these folders can be shared and are connected to Hoover. 
+![Group Folder](https://github.com/liquidinvestigations/docs-img/blob/main/1LI.jpng.jpg) **Group folders** (require admin privilege to be created); These are **project folders**. ONLY these folders can be shared and are connected to Hoover. 
 
-_Caveat: When naming folders, use only alphanumeric characters and no spaces!_
+_Caveat: When naming folders, please use only ASCII characters_
+
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/2LI.png" width=400 align=center>
 
@@ -44,7 +47,7 @@ To create group folders please follow these steps:
 
 3. Type in the name of your group folder and hit the ‘**Create’** button
 
-_Caveat: Only alphanumeric characters and no spaces allowed._
+_Caveat: When naming folders, please use only ASCII characters_
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/7LI.png" width=400 align=center>
 
@@ -110,14 +113,14 @@ An admin user will create a one-time per account token to link Nextcloud28 with 
 
 <BR CLEAR=”right” />
 
-4. Go to https://hoover.timisoara.alt-f4.ro/admin/
+4. Go to the Hoover admin page
 
 5. Click on Users and choose your admin user name  (eg. admin.timișoara)
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/18LI.png" width=600 align=center>
 
 6. Scroll down, copy paste the newly created app password (eg. NYAa3-P3A3o-7AmmT-JftRz-RGmfb) in the **Web Dav** field & click **‘Save and Continue’**
 
-_Caveat: When creating the Web Dav password, the Nextcloud28 group folder(s) associated with the admin user are added to the Hoover Nextcloud directory._
+_Caveat: When creating the Web Dav password, the Nextcloud28 group folder(s) associated with the admin user are added to the Hoover Nextcloud directory **after 5 mins**_
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/19LI.png" width=800 align=center>
 
@@ -160,7 +163,9 @@ _Caveat: Hoover collection names need to be lowercase alphanumeric and at least 
 <BR CLEAR=”right” />
 
 
-5. Congrats, your NextCloud28  group folder is now a searchable collection in Hoover!
+5. Congrats, your NextCloud28  group folder is now a searchable collection in Hoover! 
+
+_Caveat:  Wait 5 mins for your folder to appear_
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/24LI.png" width=600 align=center>
 
