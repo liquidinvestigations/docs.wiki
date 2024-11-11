@@ -21,6 +21,7 @@ This guide details how to use and administer a [Liquid Investigations][] node. A
 * [[Admin Guide: Onboarding]]
 * [[Admin Guide: Manage Hoover collections]]
 * [[Admin Guide: Permissions for Hoover collections]]
+* [Admin Guide: NextCloud 28](https://github.com/liquidinvestigations/docs/wiki/Admin%E2%80%90Guide:-Nextcloud-28)
 * [[Admin Guide: Wiki Permissions for Dokuwiki]]
 * [[Admin Guide: Using Liquid as an Onion Service]]
 * [[Admin Guide: Using Liquid on VPN]]
