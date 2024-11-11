@@ -8,6 +8,7 @@ This guide details how to use and administer a [Liquid Investigations][] node. A
 * [[User Guide: Change Password]]
 * [[User Guide: Manage 2FA Devices]]
 * [[User Guide: Rocket.Chat]]
+* [[User Guide: Nextcloud 28]]
 * [[User Guide: Nextcloud]]
 * [[User Guide: Hoover]]
 * [[User Guide: DokuWiki]]
