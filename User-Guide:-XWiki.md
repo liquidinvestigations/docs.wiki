@@ -7,4 +7,4 @@ This is one of EIC network's collaborative tools, to organize knowledge. Here is
 ***
 
 
-Back to our detailed [User Guide](https://github.com/liquidinvestigations/docs/wiki/User-Guide).
+Back to our detailed [Liquid Investigations User Guide](https://github.com/liquidinvestigations/docs/wiki/User-Guide).
