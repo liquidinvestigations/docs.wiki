@@ -3,42 +3,40 @@ This is one of EIC network's collaborative tools, to organize knowledge. The EIC
 Below are some of the key functionalities debunked:
 
 ### Home page
+On the upper right corner you can set up your Profile, search for pages, get notification, and search for pages, users and wikis indexes.
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_1.png" width=900 align=center>
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_14.png" width=200 align=center>
 
 The left side bar takes you to 'Applications' and 'Navigation' panels.
 
-<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_1.png" width=1000 align=center>
-<BR CLEAR=”right” />
-<BR CLEAR=”right” />
-
-On the upper right corner you can set up your Profile, search for pages and if you are an admin, edit Settings.
-
 #### Applications
 
-The 'Dashboard' allows you to view pages, tags and your activity stream.
+* The 'Dashboard' allows you to view pages, tags and your activity stream.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_4.png" width=800 align=center>
 
-The 'Help' section, shows you videos, basic features and other details about Xwiki.
+* The 'Help' section, shows you videos, basic features and other details about Xwiki.
 
 #### Navigation Panel
 
-Navigate to your wiki hierarchical pages, grouped in several (sub)wikis.
+Navigate through all your wiki pages.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_5.png" width=200 align=center>
 
 ### Create Page
 
-Xwiki allows for both standalone and nested pages.
+Xwiki allows for 'Nested Pages' (pages with children) and sub-wikis.
 
-On the homepage, go to the 'Create' button on the right upper corner, input your details and create your Page. This can be standalone or can have children.
+On the homepage, go to the 'Create' button on the right upper corner and create your Page.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_6.png" width=800 align=center>
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_7.png" width=800 align=center>
 
-Use the editor to describe what your page is all about.
+Use the editor to describe what your page is all about and click Save & View.
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_8.png" width=1000 align=center>
 
+#### Create Nested Pages (children)
 To create children and map them to your parent page, go to the parent page and hit the 'Create' button.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_9.png" width=1000 align=center>
@@ -47,6 +45,13 @@ To create children and map them to your parent page, go to the parent page and h
 The child pages will be grouped under your parent page, and are visible on the left hand side navigation panel.
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_11.png" width=200 align=center>
 
+#### Page History
+Whenever your make a modification to a page it is stored in that page's version history. You can compare any 2 versions of a page to see what has been changed between them. You can easily rollback to a previous version of a page if a recent modifications appears to be wrong.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_15.png" width=800 align=center>
+
+
+#### Delete a page
 To delete a page, go to the upper right corner, click on the three dots icon and select 'Delete'. You can choose if you want to delete also the children pages by checking the 'Affect children' box.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_12.png" width=800 align=center>
