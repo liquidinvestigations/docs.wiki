@@ -1,9 +1,15 @@
 This is one of EIC network's collaborative tools, to organize knowledge. The EIC knowledge base grows stronger with each project. Here is a detailed [XWiki User Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/UserGuide/).
 
-Below are some of the key functionalities debunked:
+### Intro
+Xwiki deals with **Wikis** and **Pages**. A wiki is a collection of wiki pages.
+
+When you start you are on the main wiki (Home). However it's possible to create other wikis (a.k.a subwikis). This can be useful if you wish to have some clean separation between different types of content. You can create as many wikis as you want and as many pages as you want in every wiki.
+
+Usually you start with a single wiki since that's the simplest of organization, and then when the need outgrows this wiki, you can refactor the content over several wikis.
 
 ### Home page
 On the upper right corner you can set up your Profile, search for pages, get notifications, and search for pages, users and wikis indexes (drawer icon).
+
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_1.png" width=1000 align=center>
 
 The left side bar takes you to 'Applications' and 'Navigation' panels.
@@ -24,7 +30,7 @@ Navigate through all your wiki pages.
 
 ### Create Page
 
-Xwiki allows for 'Nested Pages' (pages with children) and sub-wikis.
+Xwiki allows for **Nested Pages** (pages with children) and **Terminal Pages** (without children). **Caveat**: only admins can create Terminal Pages.
 
 On the homepage, go to the 'Create' button on the right upper corner and create your Page.
 
