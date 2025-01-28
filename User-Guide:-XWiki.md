@@ -3,7 +3,7 @@ This is one of EIC network's collaborative tools, to organize knowledge. The EIC
 Below are some of the key functionalities debunked:
 
 ### Home page
-On the upper right corner you can set up your Profile, search for pages, get notification, and search for pages, users and wikis indexes.
+On the upper right corner you can set up your Profile, search for pages, get notifications, and search for pages, users and wikis indexes (drawer icon).
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_1.png" width=1000 align=center>
 
 The left side bar takes you to 'Applications' and 'Navigation' panels.
