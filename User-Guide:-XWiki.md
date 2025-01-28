@@ -1,1 +1,1 @@
-This is EIC network's collaborative knowledge base, that grows stronger with every EIC project.  A detailed User Guide is available here: https://www.xwiki.org/xwiki/bin/view/Documentation/UserGuide/GettingStarted/WebHome
+This is EIC network's collaborative knowledge base, that grows stronger with every EIC project.  Here is adetailed [User Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/UserGuide/)
