@@ -16,6 +16,7 @@ This guide details how to use and administer a [Liquid Investigations][] node. A
 * [[User Guide: CodiMD]]
 * [[User Guide: Wiki.js]]
 * [[User Guide: Set-up Tor portable edition]]
+* [[User Guide: XWiki]]
 
 ## Administrators
 * [[Admin Guide: Onboarding]]
