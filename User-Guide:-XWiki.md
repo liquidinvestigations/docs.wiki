@@ -30,7 +30,7 @@ Navigate through all your wiki pages.
 
 ### Create Page
 
-Xwiki allows for **Nested Pages** (pages with children) and **Terminal Pages** (without children). **Caveat**: only admins can create Terminal Pages.
+Xwiki allows for **Nested Pages** (pages with children) and **Terminal Pages** (without children). **Caveat**: only admins or advanced users can create Terminal Pages.
 
 On the homepage, go to the 'Create' button on the right upper corner and create your Page.
 
