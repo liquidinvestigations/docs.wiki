@@ -1,4 +1,4 @@
-This is one of EIC network's collaborative tools, to organize knowledge. Here is a detailed [User Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/UserGuide/)
+This is one of EIC network's collaborative tools, to organize knowledge. Here is a detailed [XWiki User Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/UserGuide/)
 
 
 
