@@ -4,7 +4,7 @@ Below are some of the key functionalities debunked:
 
 ### Home page
 On the upper right corner you can set up your Profile, search for pages, get notification, and search for pages, users and wikis indexes.
-<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_1.png" width=1000 align=center>
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_1.png" width=800 align=center>
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_14.png" width=200 align=center>
 
 The left side bar takes you to 'Applications' and 'Navigation' panels.
