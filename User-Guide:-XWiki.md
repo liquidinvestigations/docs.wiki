@@ -3,9 +3,19 @@ This is one of EIC network's collaborative tools, to organize knowledge. The EIC
 ### Intro
 Xwiki deals with **Wikis** and **Pages**. A wiki is a collection of wiki pages.
 
-When you start you are on the main wiki (Home). However it's possible to create other wikis (a.k.a subwikis). This can be useful if you wish to have some clean separation between different types of content. You can create as many wikis as you want and as many pages as you want in every wiki.
+When you start you are on the main wiki (Home). However it's possible to create other wikis _(a.k.a subwikis_). This can be useful if you wish to have some clean separation between different types of content. You can create as many wikis as you want and as many pages as you want in every wiki.
 
-Usually you start with a single wiki since that's the simplest of organization, and then when the need outgrows this wiki, you can refactor the content over several wikis.
+You can do so by going to the upper right corner and clicking on the _Drawer_ icon > _Wiki Index_. 
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_14.png" width=200 align=center>
+
+
+From here you can create a brand new Wiki.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_17.png" width=1000 align=center>
+
+
+Usually you start with a single wiki since that's the simplest form of organization, and then when the need outgrows this wiki, you can refactor the content over several wikis.
 
 ### Home page
 On the upper right corner you can set up your Profile, search for pages, get notifications, and search for pages, users and wikis indexes (drawer icon).
