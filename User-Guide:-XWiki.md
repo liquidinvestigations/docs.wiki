@@ -50,6 +50,11 @@ To create children and map them to your parent page, go to the parent page and h
 The child pages will be grouped under your parent page, and are visible on the left hand side navigation panel.
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_11.png" width=200 align=center>
 
+#### Attachments
+A page can contain attachments which can then later be referenced from within a page. There are several ways to create attachment to a page: from within the Page editor, from the bottom tab called 'Attachments', or for from the upper right corner 'Drawer' icon. Attachments can be moved or deleted.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_16.png" width=800 align=center>
+
 #### Page History
 Whenever your make a modification to a page it is stored in that page's version history. You can compare any 2 versions of a page to see what has been changed between them. You can easily rollback to a previous version of a page if a recent modifications appears to be wrong.
 
