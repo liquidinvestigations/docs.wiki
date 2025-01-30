@@ -59,7 +59,7 @@ Use the editor to describe what your page is all about and click Save & View.
 To create children and map them to your parent page, go to the parent page and hit the 'Create' button.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_9.png" width=1000 align=center>
-<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_10.png" width=600 align=center>
+<img src="" width=600 align=center>
 
 The child pages will be grouped under your parent page, and are visible on the left hand side navigation panel.
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_11.png" width=200 align=center>
