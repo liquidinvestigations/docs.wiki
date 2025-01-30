@@ -12,7 +12,7 @@ To create a **Subwiki** go to the upper right corner and click on the _Drawer_ i
 
 From here you can create a brand new **Subwiki**.
 
-<img src="" width=1000 align=center>
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_17.png" width=1000 align=center>
 
 
 
