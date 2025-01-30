@@ -60,24 +60,41 @@ To create children and map them to your parent page, go to the parent page and h
 The child pages will be grouped under your parent page, and are visible on the left hand side navigation panel.
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_11.png" width=200 align=center>
 
+At the bottom of each page you will find the following tabs:
+* Comments (self explanatory)
+* Attachments (files that have been uploaded to the page)
+* History (every version of the current page)
+* Information (included pages, backlinks)
+
 #### Attachments
 A page can contain attachments which can then later be referenced from within a page. There are several ways to create attachment to a page: from within the Page editor, from the bottom tab called 'Attachments', or for from the upper right corner 'Drawer' icon. Attachments can be moved or deleted.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_16.png" width=800 align=center>
 
-#### Page History
+#### History
 Whenever your make a modification to a page it is stored in that page's version history. You can compare any 2 versions of a page to see what has been changed between them. You can easily rollback to a previous version of a page if a recent modifications appears to be wrong.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_15.png" width=800 align=center>
 
 
 #### Delete a page
-To delete a page, go to the upper right corner, click on the three dots icon and select 'Delete'. You can choose if you want to delete also the children pages by checking the 'Affect children' box.
+To delete a page, go to the upper right corner, click on "More actions" menu and select 'Delete'. You can choose if you want to delete also the children pages by checking the 'Affect children' box.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_12.png" width=800 align=center>
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_13.png" width=600 align=center>
 
+#### Export a page
+To export a single wiki page or a set of wiki pages into several formats, go to the upper right corner, click on "Export" in the "More actions" menu.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_18.png" width=800 align=center>
+
+Select the format of your choice and all the pages to be exported and click on the 'Export' button.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_19.png" width=600 align=center>
+
+#### Users
+User Management and Access Rights are set by the Administrators.
 
 <BR CLEAR=”right” />
 <BR CLEAR=”right” />
