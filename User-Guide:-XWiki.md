@@ -3,7 +3,11 @@ This is one of EIC network's collaborative tools, to organize knowledge. The EIC
 ### Intro
 Xwiki deals with **Wikis** and **Pages**. A wiki is a collection of wiki pages.
 
-When you start you are on the main wiki (Home). However it's possible to create other wikis **(eg. Subwikis)**. This can be useful if you wish to have some clean separation between different types of content. You can create as many wikis as you want and as many pages as you want in every wiki. Usually you start with a single wiki since that's the simplest form of organization, and then when the need outgrows this wiki, you can create other **Subwikis.**
+When you start you land on the main wiki (Home). 
+
+However it's possible to create other wikis **(eg. Subwikis)**. This can be useful if you wish to have some clean separation between different types of content. You can create as many wikis as you want and as many pages as you want in every wiki.
+
+Usually you start with a single wiki since that's the simplest form of organization, and then when the need outgrows this wiki, you can create other **Subwikis.**
 
 To create a **Subwiki** go to the upper right corner and click on the _Drawer_ icon > _Wiki Index_. 
 
