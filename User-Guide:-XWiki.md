@@ -22,7 +22,7 @@ From here you can create a brand new **Subwiki**.
 
 
 ### Home page
-On the upper right corner you can set up your Profile, search for pages, get notifications, and search for pages, users and wikis indexes (_Drawer_ icon).
+On the upper right corner you can set up your user profile, search for pages, get notifications, and also use the _Drawer_ icon to search for page, user and wiki indexes.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_1.png" width=1000 align=center>
 
