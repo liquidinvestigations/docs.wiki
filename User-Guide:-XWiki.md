@@ -93,9 +93,11 @@ Whenever your make a modification to a page it is stored in that page's version 
 
 
 #### Delete a page
-To delete a page, go to the upper right corner, click on "More actions" menu and select 'Delete'. You can choose if you want to delete also the children pages by checking the 'Affect children' box.
+To delete a page, go to the upper right corner, click on "More actions" menu and select 'Delete'. 
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_12.png" width=800 align=center>
+
+You can choose if you want to delete also the children pages by checking the 'Affect children' box.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_13.png" width=600 align=center>
 
@@ -118,7 +120,8 @@ Select the text you want to annotate and follow the instructions (eg. Command + 
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_22.png" width=600 align=center>
 
-Moreover, you can use the _More actions_ menu to Copy, Rename and Move pages.
+
+In addition, you can use the _More actions_ menu to Copy, Rename and Move pages.
 
 ### Users
 User Management and Access Rights are set by the Administrators. For more information please access the [User Management Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/User%20Management) and [Access Rights Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/Access%20Rights/).
