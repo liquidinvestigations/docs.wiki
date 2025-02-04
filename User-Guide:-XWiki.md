@@ -132,7 +132,10 @@ And move it to the location of your choice, by clicking on the directory icon.
 
 
 
-In addition you can the Rename and Move pages functionalities by accessing the same _More actions_ menu.
+
+
+
+In addition you can use the _Rename_ and _Move_ page functionalities, by accessing the same _More actions_ menu.
 
 ### Users
 User Management and Access Rights are set by the Administrators. For more information please access the [User Management Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/User%20Management) and [Access Rights Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/Access%20Rights/).
