@@ -121,7 +121,7 @@ Select the text you want to annotate and follow the instructions (eg. Command + 
 Moreover, you can use the _More actions_ menu to Copy, Rename and Move pages.
 
 ### Users
-User Management and Access Rights are set by the Administrators.
+User Management and Access Rights are set by the Administrators. For more information please access the [User Management Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/User%20Management) and [Access Rights Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/Access%20Rights/).
 
 <BR CLEAR=”right” />
 <BR CLEAR=”right” />
