@@ -118,7 +118,9 @@ Select the text you want to annotate and follow the instructions (eg. Command + 
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_22.png" width=600 align=center>
 
-#### Users
+Moreover, you can use the _More actions_ menu to Copy, Rename and Move pages.
+
+### Users
 User Management and Access Rights are set by the Administrators.
 
 <BR CLEAR=”right” />
