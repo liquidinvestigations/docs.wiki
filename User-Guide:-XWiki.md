@@ -120,8 +120,19 @@ Select the text you want to annotate and follow the instructions (eg. Command + 
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_22.png" width=600 align=center>
 
+#### Copy a page
 
-In addition, you can use the _More actions_ menu to Copy, Rename and Move pages.
+Use the _More actions_ menu and select the page you want to copy.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_23.png" width=800 align=center>
+
+And move it to the location of your choice, by clicking on the directory icon.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_24.png" width=400 align=center>
+
+
+
+In addition you can the Rename and Move pages functionalities by accessing the same _More actions_ menu.
 
 ### Users
 User Management and Access Rights are set by the Administrators. For more information please access the [User Management Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/User%20Management) and [Access Rights Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/Access%20Rights/).
