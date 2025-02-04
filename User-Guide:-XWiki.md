@@ -61,7 +61,7 @@ On the homepage, go to the 'Create' button on the right upper corner and create 
 Use the editor to describe what your page is all about and click Save & View.
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_8.png" width=1000 align=center>
 
-#### Create Nested Pages (children)
+### Create Nested Pages (children)
 To create a child page, go to the parent page and hit the 'Create' button.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_9.png" width=1000 align=center>
@@ -72,6 +72,8 @@ Type the name of your child page and hit 'Create'.
 
 The child pages will be grouped under your parent page, and are visible on the left hand side navigation panel.
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_11.png" width=200 align=center>
+
+### Page functionalities
 
 At the bottom of each page you will find the following tabs:
 * Comments (self explanatory)
@@ -105,6 +107,16 @@ To export a single wiki page or a set of wiki pages into several formats, go to 
 Select the format of your choice and all the pages to be exported and click on the 'Export' button.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_19.png" width=600 align=center>
+
+#### Annotate a page
+
+You can annotate a page by going to the upper right corner, click on "Annotate" in the "More actions" menu.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_21.png" width=400 align=center>
+
+Select the text you want to annotate and follow the instructions (eg. Command + M) and click the 'Add Annotation' button. Your annotation will appear as a comment at the bottom of the page.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_22.png" width=600 align=center>
 
 #### Users
 User Management and Access Rights are set by the Administrators.
