@@ -38,9 +38,15 @@ The left side bar takes you to 'Applications' and 'Navigation' panels.
 
 #### Navigation Panel
 
-Navigate through all your wiki pages.
+Located on your left hand, the Navigation Panel allows you to browse through all your wiki pages.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_5.png" width=200 align=center>
+
+You can also go to the _breadcrumb_ at the top where you can find the position of the current page in the hierarchy. 
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_20.png" width=600 align=center>
+
+You can also access directly a certain page if you know the URL.
 
 ### Create Page
 
