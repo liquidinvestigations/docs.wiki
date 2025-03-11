@@ -1,6 +1,6 @@
 This is one of EIC network's collaborative tools, to organize knowledge. The EIC knowledge base grows stronger with each project. Here is a detailed [XWiki User Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/UserGuide/).
 
-### Intro
+## Intro
 Xwiki deals with **Wikis** and **Pages**. A wiki is a collection of wiki pages.
 
 When you start you land on the main wiki (Home). 
@@ -19,16 +19,32 @@ From here you can create a brand new **Subwiki**.
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_17.png" width=1000 align=center>
 
 
-
-
-### Home page
+## Home page
 On the upper right corner you can set up your user profile, search for pages, get notifications, and also use the _Drawer_ icon to search for page, user and wiki indexes.
 
 <img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_1.png" width=1000 align=center>
 
-The left side bar takes you to 'Applications' and 'Navigation' panels.
+### Search 
+Xwiki has a pretty powerful faceted search functionality. 
 
-#### Applications
+#### Search Parameters
+You can refine and customize the parameters of your search by clicking on 'Facets'. For instance you could only search for images by checking the 'Image' File type.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/Xwiki_26.png" width=1000 align=center>
+
+#### Search Results
+Furthermore you can sort results based on relevance, title, modification date, creator etc. The search results provide a single view of the content's location, the author's last modification date, and the rendered content description.
+
+<img src="https://github.com/liquidinvestigations/docs-img/blob/main/xwiki_25.png" width=1000 align=center>
+
+
+
+
+
+
+Furthermore, the left side bar takes you to 'Applications' and 'Navigation' panels.
+
+### Applications
 
 * The 'Dashboard' allows you to view pages, tags and your activity stream.
 
@@ -36,7 +52,7 @@ The left side bar takes you to 'Applications' and 'Navigation' panels.
 
 * The 'Help' section, shows you videos, basic features and other details about Xwiki.
 
-#### Navigation Panel
+### Navigation Panel
 
 Located on your left hand, the Navigation Panel allows you to browse through all your wiki pages.
 
@@ -137,7 +153,7 @@ And move it to the location of your choice, by clicking on the directory icon.
 
 In addition you can use the _Rename_ and _Move_ page functionalities, by accessing the same _More actions_ menu.
 
-### Users
+## Users
 User Management and Access Rights are set by the Administrators. For more information please access the [User Management Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/User%20Management) and [Access Rights Guide](https://www.xwiki.org/xwiki/bin/view/Documentation/AdminGuide/Access%20Rights/).
 
 <BR CLEAR=”right” />
