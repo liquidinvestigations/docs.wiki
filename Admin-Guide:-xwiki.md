@@ -80,3 +80,8 @@ There is a command available: `./liquid import-xwiki-from-dokuwiki`
 There is a command available: `./liquid import-xwiki-from-wikijs`. 
 Follow the instructions given by the script. It is necessary to go to the wiki.js UI and dump the pages 
 using their admin menu.
+
+## Create existing users in xwiki
+
+    On first wiki creation, user database is empty
+    Admin needs to execute script when running first time: `./liquid sync-users-with-xwiki`
