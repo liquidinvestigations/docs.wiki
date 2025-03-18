@@ -83,5 +83,5 @@ using their admin menu.
 
 ## Create existing users in xwiki
 
-    On first wiki creation, user database is empty
-    Admin needs to execute script when running first time: `./liquid sync-users-with-xwiki`
+On first wiki creation, user database is empty
+Admin needs to execute script when running first time: `./liquid sync-users-with-xwiki`
