@@ -73,13 +73,30 @@ Clicking on one of the options brings up the Permissions matrix where you can se
 
 ### Dokuwiki
 
-There is a command available: `./liquid import-xwiki-from-dokuwiki`
+There is a command available: `./liquid import-xwiki-from-dokuwiki`.
+By default this will import the dokuwiki pages from ´/opt/node/volumes/dokuwiki/data/dokuwiki/data/pages`.
+To use a custom path use the command with a flag:
+`./liquid import-xwiki-from-dokuwiki --dokuwiki-path /some/custom/path/to/pages`.
 
 ### Wiki.js
 
 There is a command available: `./liquid import-xwiki-from-wikijs`. 
-Follow the instructions given by the script. It is necessary to go to the wiki.js UI and dump the pages 
+By default this will import the pages from a Wiki.js instance on the same host. To do that
+follow the instructions given by the script. It is necessary to go to the wiki.js UI and dump the pages 
 using their admin menu.
+
+It is possible to download the Wiki.js pages manually and transfer them to another host:
+1. In the Wiki.js UI go to the admin interface 
+2. Under 'Modules > Storage > Local File System':
+        - edit Path: '/some/path/in/the/container'
+        - click 'Activate' button (blue one, top right)
+        - click 'Apply' button (green one, top right)
+        - Press 'Dump all content to disk' at the bottom
+        - Wait until the process is finished
+          """
+3. Find the container id and copy the directory to your host: `docker cp <container-id>:<backup-path> <host-path>`
+4. Now you could zip the directory copy it to another host, unzip it and restore with a custom path.
+
 
 ## Create existing users in xwiki
 
