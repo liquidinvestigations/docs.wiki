@@ -74,8 +74,9 @@ Clicking on one of the options brings up the Permissions matrix where you can se
 ### Dokuwiki
 
 There is a command available: `./liquid import-xwiki-from-dokuwiki`.
-By default this will import the dokuwiki pages from ´/opt/node/volumes/dokuwiki/data/dokuwiki/data/pages`.
+By default this will import the dokuwiki pages from `/opt/node/volumes/dokuwiki/data/dokuwiki/data/pages`.
 To use a custom path use the command with a flag:
+
 `./liquid import-xwiki-from-dokuwiki --dokuwiki-path /some/custom/path/to/pages`.
 
 ### Wiki.js
