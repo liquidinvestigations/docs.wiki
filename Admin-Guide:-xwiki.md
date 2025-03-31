@@ -97,6 +97,7 @@ It is possible to download the Wiki.js pages manually and transfer them to anoth
 3. Find the container id and copy the directory to your host: `docker cp <container-id>:<backup-path> <host-path>`
 4. Now you could zip the directory copy it to another host, unzip it and restore with a custom path.
 
+`./liquid.py import-xwiki-from-wikijs --wikijs-files-path /some/path`
 
 ## Create existing users in xwiki
 
