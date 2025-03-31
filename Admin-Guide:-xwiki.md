@@ -93,7 +93,6 @@ It is possible to download the Wiki.js pages manually and transfer them to anoth
         - click 'Apply' button (green one, top right)
         - Press 'Dump all content to disk' at the bottom
         - Wait until the process is finished
-          """
 3. Find the container id and copy the directory to your host: `docker cp <container-id>:<backup-path> <host-path>`
 4. Now you could zip the directory copy it to another host, unzip it and restore with a custom path.
 
