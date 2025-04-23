@@ -22,10 +22,11 @@ Currently, the Liquid bundle let’s you index, OCR & search, tagg, build wikis,
 
 Liquid integrates already established and easy to use apps, allowing for a seamless, collaborative workflow. Currently packaged applications:
 * Index and Search: Hoover, multi-faceted search technology, creating a bridge between all the other apps
-* Wiki: Dokuwiki <img src="https://github.com/liquidinvestigations/docs-img/blob/main/logo%20dokuwiki.gif" width=25>
+* Wiki: Dokuwiki <img src="https://github.com/liquidinvestigations/docs-img/blob/main/logo%20dokuwiki.gif" width=25> and XWiki 
 * Chat: Rocket.chat <img src="https://github.com/liquidinvestigations/docs-img/blob/main/logo%20rocketchat.png" width=25>
 * Share files: Nextcloud <img src="https://github.com/liquidinvestigations/docs-img/blob/main/nextcloud_logo.png" width=25>
 * Pads: CodiMD <img src="https://github.com/liquidinvestigations/docs-img/blob/main/logo%20codimd.png" width=25>
+* Other: we constantly experiment packaging other apps useful during investigative collaborations
 
 ## Future
 
