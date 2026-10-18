@@ -10,7 +10,8 @@ This guide details how to use and administer a [Liquid Investigations][] node. A
 * [[User Guide: Rocket.Chat]]
 * [User Guide: Nextcloud 28](https://github.com/liquidinvestigations/docs/wiki/User%E2%80%90Guide:-Nextcloud-28)
 * [[User Guide: Nextcloud]]
-* [[User Guide: Hoover]]
+* [[User Guide: Hoover4]]
+* [[User Guide: Hoover (Legacy)|User Guide: Hoover]]
 * [[User Guide: DokuWiki]]
 * [[User Guide: Hypothesis]]
 * [[User Guide: CodiMD]]
@@ -20,8 +21,9 @@ This guide details how to use and administer a [Liquid Investigations][] node. A
 
 ## Administrators
 * [[Admin Guide: Onboarding]]
-* [[Admin Guide: Manage Hoover collections]]
-* [[Admin Guide: Permissions for Hoover collections]]
+* [[Admin Guide: Hoover4]]
+* [[Admin Guide: Manage Hoover (Legacy) collections|Admin Guide: Manage Hoover collections]]
+* [[Admin Guide: Permissions for Hoover (Legacy) collections|Admin Guide: Permissions for Hoover collections]]
 * [Admin Guide: NextCloud 28](https://github.com/liquidinvestigations/docs/wiki/Admin%E2%80%90Guide:-Nextcloud-28)
 * [[Admin Guide: Wiki Permissions for Dokuwiki]]
 * [[Admin Guide: Using Liquid as an Onion Service]]
