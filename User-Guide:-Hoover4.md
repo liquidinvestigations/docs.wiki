@@ -50,13 +50,15 @@ Every page shares the dark rail down the left edge. From the top:
 
 Hold the pointer over an icon to show its name beside it.
 
-**Resizable split pane for pages**
+<a href="img/home.png"><img src="img/home.png" alt="Home page" width="100%"></a>
+
+
+**Resizable split panes for pages**
 
 Most pages have a flexible divider between their panes (eg. The search results page and their preview, the Storage page and it's browsing collection preview, The three panes when drilling down from storage into an actual document, as well as the Chat conversation and its side
 pane workspace). You can drag a divider to change the width of a pane, and double-click it to put it back. Each
 width is remembered by the browser.
 
-<a href="img/home.png"><img src="img/home.png" alt="Home page" width="100%"></a>
 
 <br clear="right">
 
