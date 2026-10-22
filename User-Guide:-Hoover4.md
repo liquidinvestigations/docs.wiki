@@ -1172,14 +1172,14 @@ question from the one you asked.
 showing 12 means twelve documents among those that already match everything else you have
 set.
 
-## 13 **Reporting a bug or sending feedback**
+## 13 Reporting a bug or sending feedback
 
 <img src="crops/feedback-form-bug-and-1-more.png" align="right" width="40%" alt="Red frames mark Bug, Feedback and Send.">
 
 <a href="img/feedback-form.png"><img src="img/feedback-form.png" alt="Feedback form with captured page and debug context" width="100%"></a>
 
 
-Select the **Bug ** icon at the bottom of the rail. The icon will turn red. A full-screen form will allow you to file a report, capture a page the browser information and the browser log. 
+Select the **Bug** icon at the bottom of the rail. The icon will turn red. A full-screen form will allow you to file a report, capture a page the browser information and the browser log. 
 
 Select **Bug** or **Feedback**, write a title and a description, and select **Send**. You can paste links to other pages of the application into the description. Frames, canvases and some embedded viewers can look different in the image.
 
