@@ -8,8 +8,8 @@ Your administrator supplies the site address and account access.
 
 ## Contents
 
-1. [Getting in](#1-getting-in)
-2. [The layout](#2-the-layout)
+1. [Accessing Hoover4](#1-getting-in)
+2. [Key icons](#2-the-layout)
 3. [Home](#3-home)
 4. [Search](#4-search)
 5. [Filters](#5-filters)
@@ -24,16 +24,15 @@ Your administrator supplies the site address and account access.
 
 ---
 
-## 1. Getting in
+## 1. Accessing Hoover4
 
-Sign in through your deployment's sign-in page.
-Your group memberships determine which collections you can read.
-Ask your administrator when an expected collection is absent.
+You will see the link to Hoover4 after logging into your Liquid investigations instance.
+Your group memberships determine which collections you can read. If an expected collection is absent from your view, pleas reach out to your administrator.
 Administration controls appear only for accounts with administrator access.
 
 ---
 
-## 2. The layout
+## 2. Key Icons
 
 <img src="crops/home-logo-and-1-more.png" align="right" width="40%" alt="Red frames mark the H logo, the Home icon, the Search icon, the Storage icon, the AI chat icon, the bug icon and the person icon.">
 
