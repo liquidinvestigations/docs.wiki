@@ -20,7 +20,7 @@ Your administrator supplies the site address and account access.
 10. [Investigation boards](#10-investigation-boards)
 11. [Sharing and bookmarking](#11-sharing-and-bookmarking)
 12. [Review search and processing limits.](#12-review-search-and-processing-limits)
-13. [Report a Bug](#13-report-a-bug)
+13. [Report a bug or send feedback](#13-report-a-bug-or-send-feedback)
 
 ---
 
@@ -1171,7 +1171,7 @@ question from the one you asked.
 showing 12 means twelve documents among those that already match everything else you have
 set.
 
-## 13. Reporting a bug or sending feedback
+## 13. Report a bug or send feedback
 
 Select the **Bug** icon at the bottom of the rail. The icon will turn red. A full-screen form will allow you to file a report, capture a page the browser information and the browser log. 
 
