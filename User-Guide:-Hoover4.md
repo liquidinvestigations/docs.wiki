@@ -10,7 +10,7 @@ Your administrator supplies the site address and account access.
 
 1. [Accessing Hoover4](#1-getting-in)
 2. [Key icons](#2-the-layout)
-3. [Home](#3-home)
+3. [Home Page](#3-home)
 4. [Search](#4-search)
 5. [Filters](#5-filters)
 6. [Sorting and paging](#6-sorting-and-paging)
@@ -67,29 +67,16 @@ width is remembered by the browser.
 ---
 
 
-## 3. Home
+## 3. Home Page
 
-The landing page has two cards.
+The landing page has three cards.
 
-**Text Search** carries the search box. Type a term and press <kbd>Enter</kbd>, the box
+The **Text Search** card carries the search box. Type a term and press <kbd>Enter</kbd>, the box
 submits on Enter, there is no separate button.
 
-**AI Chat** links to a new conversation or to your earlier ones.
+The **AI Chat** card links to a new conversation or to your earlier ones.
 
-Below them is a feedback card. Its button opens the same report as the bug icon in the rail.
-
-### Reporting a bug or sending feedback
-
-<a href="img/feedback-form.png"><img src="img/feedback-form.png" alt="Feedback form with captured page and debug context" width="100%"></a>
-
-<img src="crops/feedback-form-bug-and-1-more.png" align="right" width="40%" alt="Red frames mark Bug, Feedback and Send.">
-
-Select the bug icon at the bottom of the rail. The icon turns red while the browser copies the
-page and draws an image of it. A full-screen form then shows the image, the size of the image
-and of the page copy, the browser information and the browser log. Select **Bug** or
-**Feedback**, write a title and a description, and select **Send**. You can paste links to
-other pages of the application into the description. Frames, some canvases and some embedded
-viewers can look different in the image, and the form names them when the page has them.
+The **Send feedback** card opens the same report as the **Bug** icon in the rail.
 
 
 <br clear="right">
@@ -1183,3 +1170,16 @@ question from the one you asked.
 **Filter counts are counts within the rest of the query**, not counts in the corpus. A chip
 showing 12 means twelve documents among those that already match everything else you have
 set.
+
+## 13 **Reporting a bug or sending feedback**
+
+<img src="crops/feedback-form-bug-and-1-more.png" align="right" width="40%" alt="Red frames mark Bug, Feedback and Send.">
+
+<a href="img/feedback-form.png"><img src="img/feedback-form.png" alt="Feedback form with captured page and debug context" width="100%"></a>
+
+
+Select the **Bug ** icon at the bottom of the rail. The icon will turn red. A full-screen form will allow you to file a report, capture a page the browser information and the browser log. 
+
+Select **Bug** or **Feedback**, write a title and a description, and select **Send**. You can paste links to other pages of the application into the description. Frames, canvases and some embedded viewers can look different in the image.
+
+<br clear="right">
