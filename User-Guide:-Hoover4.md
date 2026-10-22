@@ -18,7 +18,6 @@ Your administrator supplies the site address and account access.
 8. [Storage, browsing by folder](#8-storage-browsing-by-folder)
 9. [AI chat](#9-ai-chat)
 10. [Investigation boards](#10-investigation-boards)
-
 11. [Sharing and bookmarking](#11-sharing-and-bookmarking)
 12. [Review search and processing limits.](#12-review-search-and-processing-limits)
 13. [Report a Bug](#13-report-a-bug)
@@ -1145,7 +1144,7 @@ A route that cannot be decoded shows **Page not found**.
 ---
 
 
-## 12. Review search and processing limits.
+## 12. Review search and processing limits
 
 These are properties of how search works here, not faults, and each has a visible sign on
 the page.
@@ -1172,15 +1171,14 @@ question from the one you asked.
 showing 12 means twelve documents among those that already match everything else you have
 set.
 
-## 13 Reporting a bug or sending feedback
-
-<img src="crops/feedback-form-bug-and-1-more.png" align="right" width="40%" alt="Red frames mark Bug, Feedback and Send.">
-
-<a href="img/feedback-form.png"><img src="img/feedback-form.png" alt="Feedback form with captured page and debug context" width="100%"></a>
-
+## 13. Reporting a bug or sending feedback
 
 Select the **Bug** icon at the bottom of the rail. The icon will turn red. A full-screen form will allow you to file a report, capture a page the browser information and the browser log. 
 
 Select **Bug** or **Feedback**, write a title and a description, and select **Send**. You can paste links to other pages of the application into the description. Frames, canvases and some embedded viewers can look different in the image.
+
+<img src="crops/feedback-form-bug-and-1-more.png" align="right" width="40%" alt="Red frames mark Bug, Feedback and Send.">
+
+<a href="img/feedback-form.png"><img src="img/feedback-form.png" alt="Feedback form with captured page and debug context" width="100%"></a>
 
 <br clear="right">
