@@ -21,6 +21,7 @@ Your administrator supplies the site address and account access.
 
 11. [Sharing and bookmarking](#11-sharing-and-bookmarking)
 12. [Review search and processing limits.](#12-review-search-and-processing-limits)
+13. [Report a Bug](#13-report-a-bug)
 
 ---
 
