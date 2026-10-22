@@ -8,9 +8,9 @@ Your administrator supplies the site address and account access.
 
 ## Contents
 
-1. [Accessing Hoover4](#1-getting-in)
-2. [Key icons](#2-the-layout)
-3. [Home Page](#3-home)
+1. [Accessing Hoover4](#1-accessing-Hoover4)
+2. [Key icons](#2-key-icons)
+3. [Home Page](#3-home-page)
 4. [Search](#4-search)
 5. [Filters](#5-filters)
 6. [Sorting and paging](#6-sorting-and-paging)
